@@ -41,4 +41,7 @@ versions ran on different nodes of the same model.
 
 ## GPU (A100)
 
-The GPU benchmark is in its own repository: [bench-pykokkos-cpp-cuda](https://github.com/canoPdev/bench-pykokkos-cpp-cuda) ([results](https://github.com/canoPdev/bench-pykokkos-cpp-cuda/wiki)).
+The GPU benchmark of the same versions is in its own repository,
+[bench-pykokkos-cpp-cuda](https://github.com/canoPdev/bench-pykokkos-cpp-cuda), with its results on
+[its wiki](https://github.com/canoPdev/bench-pykokkos-cpp-cuda/wiki). On an A100 (2026-11-28), pykokkos / C++
+is 1.06 and 0.99 in 2D, and 1.12, 1.10 and 1.22 in 3D. The A100 is 9 to 22 times faster than this CPU node.
